@@ -1,3 +1,1 @@
-![](http://olczak.com/foto/vw-passat-b5-tuning/vw-passat-b5-tuning-05-2000x1039.jpg)
-
-Welcome to the DMI wiki!
+![1. atteels](https://github.com/AudarsKarlis/DMI/blob/master/datacamp.png?raw=true)Welcome to the DMI wiki!
