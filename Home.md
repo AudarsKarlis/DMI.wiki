@@ -1,1 +1,3 @@
-![sss](https://www.google.lv/search?q=passat+b7&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjfko_64aXZAhUEkCwKHbXlAAcQ_AUICigB&biw=1920&bih=915#imgrc=zxpDvw0ZgLoABM:)Welcome to the DMI wiki!
+![](http://olczak.com/foto/vw-passat-b5-tuning/vw-passat-b5-tuning-05-2000x1039.jpg)
+
+Welcome to the DMI wiki!
