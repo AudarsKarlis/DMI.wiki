@@ -6,4 +6,4 @@
 
 ![3. atteels](https://github.com/AudarsKarlis/DMI/blob/master/datacamp2.png?raw=true)Šajā attēlā ir redzams, ka 100 % esmu ieguvis arī tādās sadaļās, kā "Data frames" un "Lists".
 
-Tātad es esmu izpildījis pasniedzēja uzdoto mājas darbu, pavadot 4 darba stundas, lai apgūtu pamatus, kas nepieciešami, programmējot R valodā.
+Tātad es esmu izpildījis pasniedzēja uzdoto mājas darbu, pavadot 4 darba stundas R programmēšanas valodas apguvē.
